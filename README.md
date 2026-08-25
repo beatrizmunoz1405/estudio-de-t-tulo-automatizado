@@ -2,9 +2,10 @@
 
 **Pontificia Universidad Javeriana · 2026-II · Docente: Pedro Ardila**
 
-> **Estudiante:** [escribe aquí tu nombre completo]
-> **Nombre del proyecto:** [escribe aquí el nombre de tu herramienta]
-> **Fecha de inicio:** [AAAA-MM-DD]
+> **Estudiante:** Beatriz Helena Muñoz Prieto
+> **Nombre del proyecto:** Automatización estudio de títulos
+> **Fecha de inicio:** 25 de agosto 2026
+> 
 
 ---
 
